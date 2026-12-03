@@ -1,5 +1,7 @@
 # Online Voting System
 
+![Online Voting System](screenshots/linkedin-cover.png)
+
 A web-based voting system built with PHP and MySQL. Registered voters log in and cast votes for student council positions. Administrators manage candidates and voters and view live results.
 
 Programmed by **Atheeq Nasrullah**.
